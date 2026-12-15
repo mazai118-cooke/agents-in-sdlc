@@ -1,6 +1,7 @@
 ---
 slug: zh-cn/real-world-development/vscode
-title: "VS Code"
+title: "Visual Studio Code"
+description: "在 VS Code 中使用 Copilot Chat 智能体模式、MCP 和自定义智能体，构建并验证 Tailspin Toys 功能。"
 authors:
   - geektrainer
 lastUpdated: 2026-06-30
@@ -16,7 +17,7 @@ VS Code 中的 **[GitHub Copilot Chat](https://code.visualstudio.com/docs/copilo
 |----------|-------|-------------|
 | [0. 先决条件][ex0] | 设置 | 创建存储库和 codespace |
 | [1. 自定义指令][ex1] | 上下文 | 在 VS Code 中添加并验证自定义指令 |
-| [2. 代理模式][ex2] | 代码生成 | 使用代理模式构建筛选功能 |
+| [2. 智能体模式][ex2] | 代码生成 | 使用智能体模式构建筛选功能 |
 | [3. 结合 Playwright 使用 MCP][ex3] | 外部工具 | 使用 Playwright MCP 服务器在浏览器中测试功能 |
 | [4. 自定义代理][ex4] | 专用代理 | 审阅并使用自定义代理 |
 | [5. 管理代理][ex5] | 监控 | 监控并引导代理会话 |
